@@ -1,0 +1,130 @@
+/* PTS Dashboard - DigiNova Style */
+
+.pts-stats-widget {
+    margin-bottom: 1.5rem;
+}
+
+/* Card Base */
+.pts-stat-card {
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 110px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Geometric pattern overlay (DigiNova style triangles) */
+.pts-stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+        linear-gradient(135deg, rgba(255,255,255,0.08) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(255,255,255,0.08) 25%, transparent 25%),
+        linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+        linear-gradient(315deg, rgba(255,255,255,0.05) 25%, transparent 25%);
+    background-position: 0 0, 0 0, 0 0, 0 0;
+    background-size: 60px 60px;
+    background-repeat: repeat;
+    pointer-events: none;
+}
+
+.pts-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Colors */
+.pts-stat-card.card-blue {
+    background: #2196F3;
+}
+
+.pts-stat-card.card-green {
+    background: #2ECC71;
+}
+
+.pts-stat-card.card-dark {
+    background: #34495E;
+}
+
+.pts-stat-card.card-red {
+    background: #E74C3C;
+}
+
+.pts-stat-card.card-gray {
+    background: #6c757d;
+}
+
+/* Icon (Left side) */
+.pts-stat-card .stat-icon {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.pts-stat-card .stat-icon i {
+    font-size: 3.5rem;
+    color: white;
+    opacity: 0.95;
+}
+
+/* Content (Right side) */
+.pts-stat-card .stat-content {
+    text-align: right;
+    position: relative;
+    z-index: 1;
+}
+
+.pts-stat-card .stat-title {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 0.4rem;
+    line-height: 1.2;
+}
+
+.pts-stat-card .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .pts-stat-card .stat-icon i {
+        font-size: 2.5rem;
+    }
+    
+    .pts-stat-card .stat-title {
+        font-size: 1rem;
+    }
+    
+    .pts-stat-card .stat-number {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .pts-stat-card {
+        padding: 1rem;
+    }
+    
+    .pts-stat-card .stat-icon i {
+        font-size: 2rem;
+    }
+    
+    .pts-stat-card .stat-number {
+        font-size: 1.75rem;
+    }
+}

@@ -1,0 +1,163 @@
+
+.pts-search {
+    margin-bottom: 20px;
+}
+
+.pts-search h1 {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #1a202c;
+}
+
+/* Tabs */
+.pts-search .pts-search-tabs {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.pts-search .pts-search-tabs .nav-link {
+    color: #64748b;
+    border: none;
+    padding: 0.75rem 1rem;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.pts-search .pts-search-tabs .nav-link:hover {
+    color: #198754;
+    background: transparent;
+    border-color: transparent;
+}
+
+.pts-search .pts-search-tabs .nav-link.active {
+    color: #198754;
+    background: transparent;
+    border-bottom: 2px solid #198754;
+    font-weight: 600;
+}
+
+/* Search Form Card */
+.pts-search .pts-search-form {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.pts-search .pts-search-form .card-body {
+    padding: 1.5rem;
+}
+
+.pts-search .pts-search-form .form-label {
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.pts-search .pts-search-form .form-control {
+    padding: 0.625rem 0.875rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.pts-search .pts-search-form .form-control:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.1);
+}
+
+/* Form group - butonlar arası boşluk */
+.pts-search .form-group .btn {
+    margin-right: 8px;
+}
+
+/* Search Results Card */
+.pts-search .pts-search-results {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.pts-search .pts-search-results .card-header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem 1.5rem;
+}
+
+.pts-search .pts-search-results .card-header h5 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.pts-search .pts-search-results .card-header .badge {
+    background: #f1f5f9 !important;
+    color: #475569 !important;
+    font-weight: 500;
+    padding: 0.35rem 0.65rem;
+}
+
+/* Table */
+.pts-search .table thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.875rem 1rem;
+}
+
+.pts-search .table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.9rem;
+}
+
+.pts-search .table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* License Plate */
+.pts-search .license-plate {
+    background: white;
+    border: 2px solid #1a202c;
+    color: #1a202c;
+    padding: 0.25rem 0.625rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+    display: inline-block;
+}
+
+/* Pagination */
+.pts-search .pagination {
+    margin: 0;
+}
+
+.pts-search .pagination .page-link {
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    padding: 0.5rem 0.875rem;
+    font-size: 0.875rem;
+}
+
+.pts-search .pagination .page-item.active .page-link {
+    background: #198754;
+    border-color: #198754;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pts-search h1 {
+        font-size: 1.5rem;
+    }
+    
+    .pts-search .pts-search-form .card-body {
+        padding: 1rem;
+    }
+}

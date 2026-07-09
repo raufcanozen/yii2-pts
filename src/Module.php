@@ -1,43 +1,55 @@
 <?php
+namespace raufcanozen\pts;
 
-namespace {{vendor}}\{{package}};
-
+use Yii;
 use portalium\base\Event;
-use {{vendor}}\{{package}}\components\TriggerActions;
+use raufcanozen\pts\components\CameraComponent;
+use raufcanozen\pts\components\RecordingComponent;
+use raufcanozen\pts\components\LocationComponent;
 
 class Module extends \portalium\base\Module
 {
-    public static $tablePrefix = '{{package}}_';
-    
-    public static $name = '{{package}}';
+    public static $tablePrefix = 'pts_';
+    public static $name = 'pts';
+    public static $description = 'pts Module';
 
-    public static $description = '{{package}} Module';
+    public $controllerNamespace = 'raufcanozen\pts\controllers';
+
 
     public $apiRules = [
         [
             'class' => 'yii\rest\UrlRule',
+
             'controller' => [
-                '{{package}}/default',
-            ]
+                'pts/detection',
+            ],
+
+            'pluralize' => false,
+                        
+            'tokens' => [
+                '{id}' => '<id:\\d+>',
+            ],
+            
+
         ],
     ];
-    
+
+    public function init()
+    {
+        parent::init();
+        if (Yii::$app instanceof \yii\console\Application) {
+            $this->controllerNamespace = 'raufcanozen\pts\controllers\console';
+        }
+
+       
+    }
+
     public static function moduleInit()
-    {
-        self::registerTranslation('{{package}}','@{{vendor}}/{{package}}/messages',[
-            '{{package}}' => '{{package}}.php',
-        ]);
-    }
+{
+    self::registerTranslation('pts', '@raufcanozen/pts/messages', [
+        'pts' => 'pts.php',
+    ]);
+}
 
-    public static function t($message, array $params = [])
-    {
-        return parent::coreT('{{package}}', $message, $params);
-    }
-
-    /* 
-        public function registerEvents()
-        {
-            Event::on($this::className(), UserModule::EVENT_USER_DELETE_BEFORE, [new TriggerActions(), 'onUserDeleteBefore']);
-        } 
-    */
+   
 }
